@@ -33,7 +33,7 @@ body:
     id: game
     attributes:
       label: Game
-      description: The title as it shipped.
+      description: The title as it shipped. Several games in this repository? Separate them with " / " (Sonic Advance / Sonic Advance 2): each gets its own row.
       placeholder: "The Legend of Zelda: Majora's Mask"
     validations:
       required: true
